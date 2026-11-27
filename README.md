@@ -24,8 +24,7 @@ An Agentic AI Chatbot built using **LangChain, LangGraph, FastAPI, and Streamlit
 - Tavily Search API
 - Pydantic
 
-## 📁 Project Structure
-
+📁 Project Structure
 
 agentic-chatbot-fastapi/
 │
@@ -35,8 +34,6 @@ agentic-chatbot-fastapi/
 ├── requirements.txt
 ├── .gitignore
 └── .env
-
-
 
 
 ## ⚙️ Installation and Setup
@@ -114,7 +111,7 @@ The chatbot interface will open in your browser.
 
 ## 👩‍💻 Author
 
-**Minahil Aslam**
+**Manahil Aslam**
 
 [GitHub](https://github.com/Minahil-Aslam)
 
